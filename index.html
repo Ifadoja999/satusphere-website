@@ -80,6 +80,7 @@
 
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
         tailwind.config = {
@@ -420,41 +421,33 @@
     </style>
 </head>
 <body class="font-body selection:bg-primary-container selection:text-on-primary-container">
-<!-- TopNavBar -->
-<nav class="fixed top-0 w-full z-50 bg-[#051426]/80 backdrop-blur-xl shadow-[0_0_40px_rgba(29,161,242,0.08)]">
-<div class="flex justify-between items-center px-4 md:px-10 py-4 md:py-6 max-w-[1440px] mx-auto gap-3">
-<div class="flex items-center gap-2 md:gap-3 min-w-0">
-<img alt="SatUsPhere Logo" class="h-8 w-8 md:h-10 md:w-10 rounded-full shrink-0" src="https://res.cloudinary.com/dohifm2sv/image/upload/q_auto/f_auto/v1775244863/satusphere_logo_cwrmdt.png"/>
-<span class="text-lg md:text-2xl font-black tracking-tighter text-[#F7931A] font-headline uppercase truncate">SatUsPhere</span>
+<!-- TopNavBar (Stitch design, Dec 2026) -->
+<nav class="w-full sticky top-0 z-50 bg-[#070E19]/95 border-b border-[#404754]/40">
+<div class="max-w-7xl mx-auto px-6 md:px-8 py-4 flex items-center justify-between gap-4">
+<a href="/" class="inline-flex items-center gap-2 min-w-0 rounded-[4px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB969]">
+<div class="w-8 h-8 rounded-[4px] overflow-hidden bg-[#19202B] shrink-0 border border-[#404754]/50">
+<img src="https://res.cloudinary.com/dohifm2sv/image/upload/q_auto/f_auto/v1775244863/satusphere_logo_cwrmdt.png" alt="SatUsPhere logo" class="w-full h-full object-cover"/>
 </div>
-<a href="https://satusphere.teachable.com/p/bitcoin-from-scratch" target="_blank" rel="noopener" class="bg-[#F7931A] text-[#4b2800] px-4 md:px-6 py-2 md:py-2.5 rounded-xl font-headline font-black uppercase tracking-tighter text-xs md:text-sm transition-transform scale-95 active:scale-90 bloom-orange inline-block no-underline shrink-0 whitespace-nowrap">
-            START LEARNING
-        </a>
+<span class="font-['Alatsi'] text-[24px] leading-[32px] tracking-wide uppercase text-[#E89B3C] truncate">SATUSPHERE</span>
+</a>
+<a href="https://satusphere.teachable.com/p/bitcoin-from-scratch" target="_blank" rel="noopener" class="shrink-0 whitespace-nowrap inline-flex items-center justify-center px-4 md:px-6 py-2 rounded-[8px] bg-[#E89B3C] text-[#2B1700] font-['Instrument_Sans'] text-[12px] leading-[16px] font-bold uppercase tracking-wider shadow-lg shadow-[#E89B3C]/20 hover:bg-[#FFB969] transition-colors duration-150 ease-out no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB969]">START LEARNING</a>
 </div>
 </nav>
-<!-- Hero Section -->
-<header class="relative min-h-screen flex flex-col items-center justify-center pt-32 md:pt-24 overflow-hidden">
-<!-- Celestial Background Elements -->
-<div class="absolute inset-0 z-0">
-<div class="coin-glow-field"></div>
-<img alt="Cinematic floating 3D Bitcoin coins" class="w-full h-full object-cover opacity-80 hero-bg-animated relative z-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDWIUhyKiwEKjlqbR7j8anhM6CwwYc7Tly-yx09Ef9CirFXvfPlfGZ8XNqe83tO6qepPLVowCURJq2Z6pIu4_3fp6ttCk-IMFjCwDgrD_I_11ICkeafS7PibCfA73DMoJ3z7g9XReMD6rpg9XxK69jQ8B8266hKfV2xtxjYX72iX47_OHNXpIvAwGfKYhCnNsW8JFZAjQp1HpEffp4o354Hflz02VFy9tPKYbjroLNYlP0S4YmnJISoETR1qUqC4GT9_KW-wtTQbU"/>
-<div class="absolute inset-0 bg-gradient-to-b from-[#051426]/20 via-[#051426]/50 to-[#051426] z-2"></div>
-</div>
-<div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
-<h1 class="text-6xl md:text-8xl font-headline font-black tracking-tighter leading-[0.9] mb-6 text-white" style="text-shadow: 0 4px 24px rgba(0,0,0,0.5);">
-            SEE BITCOIN LIKE <br/> <span class="bg-gradient-to-r from-[#F7931A] via-[#E066FF] to-[#1DA1F2] bg-clip-text text-transparent">NEVER BEFORE</span>
+<!-- Hero Section (Stitch design, Dec 2026) -->
+<header class="relative w-full overflow-hidden flex flex-col justify-center pt-12 pb-28 md:pb-32 min-h-[max(620px,calc(100svh_-_65px))] md:min-h-[max(680px,calc(100svh_-_65px))]">
+<img src="/assets/hero-bitcoin-background.jpg" alt="Ultra-sharp 3D golden Bitcoins illuminated by warm gold and cobalt blue studio rim lighting" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover object-center"/>
+<div class="relative z-10 w-[calc(100%-32px)] max-w-2xl mx-auto px-8 py-8 flex flex-col items-center text-center gap-6 rounded-[24px] bg-[#070E19]/45 backdrop-blur-md border border-[#404754]/25 shadow-2xl">
+<h1 class="font-['Alatsi'] font-normal text-[32px] leading-[36px] tracking-[0.5px] md:text-[64px] md:leading-[68px] md:tracking-[1px] uppercase text-white text-balance drop-shadow-md">
+<span class="block">SEE BITCOIN LIKE</span>
+<span class="block bg-gradient-to-r from-[#E89B3C] via-[#A855F7] to-[#3B82F6] bg-clip-text text-transparent">NEVER BEFORE</span>
 </h1>
-<p class="text-xl md:text-2xl text-white/80 max-w-2xl mx-auto mb-10 leading-relaxed font-medium">
-            34 3D animated lessons. From the history of money to self-custody.
-        </p>
-<div class="flex flex-col sm:flex-row gap-4 sm:gap-8 justify-center items-center">
-<a href="https://satusphere.teachable.com/p/bitcoin-from-scratch" target="_blank" rel="noopener" class="px-12 py-6 bg-[#F7931A] text-[#4b2800] rounded-xl font-headline font-black text-xl tracking-widest transition-all bloom-orange hover:scale-105 active:scale-95 inline-block no-underline">
-                START LEARNING
-            </a>
-<button onclick="document.getElementById('videoModal').classList.remove('hidden')" class="group flex items-center gap-3 text-white border border-white/30 hover:border-white/70 px-8 py-4 rounded-xl font-headline font-bold text-sm tracking-widest uppercase transition-all hover:bg-white/5 active:scale-95">
-<span class="material-symbols-outlined text-xl text-[#1DA1F2]" style='font-variation-settings: "FILL" 1;'>play_circle</span>
-                Watch Sample Video
-            </button>
+<p class="font-['Instrument_Sans'] text-[16px] leading-[24px] md:text-[18px] md:leading-[28px] text-white max-w-xl text-pretty drop-shadow">34 3D animated lessons. From the history of money to self-custody.</p>
+<div class="flex flex-wrap items-center justify-center gap-4 pt-1">
+<a href="https://satusphere.teachable.com/p/bitcoin-from-scratch" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-8 py-4 rounded-[8px] bg-[#E89B3C] text-[#2B1700] font-['Instrument_Sans'] text-[14px] leading-[20px] font-bold uppercase tracking-wider shadow-lg shadow-[#E89B3C]/25 hover:bg-[#FFB969] transition-colors duration-150 ease-out no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB969]">START LEARNING</a>
+<button type="button" onclick="document.getElementById('videoModal').classList.remove('hidden')" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-[8px] border border-[#404754] bg-[#070E19]/75 text-white font-['Instrument_Sans'] text-[14px] leading-[20px] font-bold uppercase tracking-wider hover:bg-[#232A36]/90 transition-colors duration-150 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ADC6FF]">
+<span class="material-symbols-outlined text-[#3B82F6]" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">play_circle</span>
+<span>WATCH SAMPLE VIDEO</span>
+</button>
 </div>
 </div>
 </header>
